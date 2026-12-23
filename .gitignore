@@ -1,0 +1,33 @@
+# Local Python environment and editor settings
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.idea/
+.vscode/
+*.log
+Thumbs.db
+.DS_Store
+
+# Downloaded datasets, base models and local inference outputs
+/data/
+/raw_data/
+/testdata/
+/detect_results/
+/*.pt
+/samples/*_detected.*
+
+# Keep the two trained models and their evaluation summaries
+/runs/*
+!/runs/bird_detect/
+!/runs/bird_detect_s/
+/runs/*/*
+!/runs/*/metrics.txt
+!/runs/*/results.csv
+!/runs/*/results.png
+!/runs/*/confusion_matrix.png
+!/runs/*/weights/
+/runs/*/weights/*
+!/runs/*/weights/best.pt

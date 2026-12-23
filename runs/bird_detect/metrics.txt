@@ -1,0 +1,33 @@
+鸟类检测模型训练结果
+==================================================
+训练时间:   2026-11-29 11:15:03
+设备:       NVIDIA GeForce RTX 5070 Ti Laptop GPU
+基础模型:   yolov8n.pt
+训练轮次:   100
+批次大小:   16
+图像尺寸:   640
+最佳权重:   d:\treecows\bird_detection\runs\bird_detect\weights\best.pt
+
+验证集指标:
+  mAP@50:     0.9684
+  mAP@50-95:  0.7344
+  Precision:  0.9384
+  Recall:     0.9246
+
+各类别 mAP@50-95:
+  [ 0] american_crow: 0.7978
+  [ 1] house_sparrow: 0.7987
+  [ 2] blue_jay: 0.7097
+  [ 3] cardinal: 0.7347
+  [ 4] belted_kingfisher: 0.7049
+  [ 5] american_three_toed_woodpecker: 0.6118
+  [ 6] red_winged_blackbird: 0.7379
+  [ 7] dark_eyed_junco: 0.6852
+  [ 8] indigo_bunting: 0.7401
+  [ 9] purple_finch: 0.8277
+  [10] northern_flicker: 0.7286
+  [11] red_breasted_merganser: 0.7983
+  [12] mallard: 0.7017
+  [13] ruby_throated_hummingbird: 0.6319
+  [14] barn_swallow: 0.7164
+  [15] american_goldfinch: 0.8253
